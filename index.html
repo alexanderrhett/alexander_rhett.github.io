@@ -1,5 +1,42 @@
-github-landing/
-│
-├── index.html
-├── style.css
-└── script.js
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>GitHub Landing Page</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Navigation -->
+    <nav>
+        <div class="logo">GitHub</div>
+        <ul>
+            <li><a href="#">Features</a></li>
+            <li><a href="#">Documentation</a></li>
+            <li><a href="#">Pricing</a></li>
+            <li><a href="#">Sign In</a></li>
+        </ul>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="hero-content">
+            <h1>Build and Ship Software Together</h1>
+            <p>
+                Join millions of developers using GitHub to collaborate,
+                manage code, and build amazing projects.
+            </p>
+
+            <div class="search-box">
+                <input type="text" id="username" placeholder="Enter GitHub username">
+                <button onclick="findUser()">Search User</button>
+            </div>
+
+            <div id="result"></div>
+        </div>
+    </section>
+
+    <script src="script.js"></script>
+</body>
+</html>

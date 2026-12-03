@@ -1,42 +1,95 @@
-<!DOCTYPE html>
-<html lang="en">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>GitHub Landing Page</title>
-    <link rel="stylesheet" href="style.css">
-</head>
-<body>
 
-    <!-- Navigation -->
-    <nav>
-        <div class="logo">GitHub</div>
-        <ul>
-            <li><a href="#">Features</a></li>
-            <li><a href="#">Documentation</a></li>
-            <li><a href="#">Pricing</a></li>
-            <li><a href="#">Sign In</a></li>
-        </ul>
-    </nav>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
 
-    <!-- Hero Section -->
-    <section class="hero">
-        <div class="hero-content">
-            <h1>Build and Ship Software Together</h1>
-            <p>
-                Join millions of developers using GitHub to collaborate,
-                manage code, and build amazing projects.
-            </p>
+body {
+    background: #0d1117;
+    color: white;
+}
 
-            <div class="search-box">
-                <input type="text" id="username" placeholder="Enter GitHub username">
-                <button onclick="findUser()">Search User</button>
-            </div>
+nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 10%;
+}
 
-            <div id="result"></div>
-        </div>
-    </section>
+.logo {
+    font-size: 28px;
+    font-weight: bold;
+}
 
-    <script src="script.js"></script>
-</body>
-</html>
+nav ul {
+    display: flex;
+    list-style: none;
+    gap: 25px;
+}
+
+nav a {
+    text-decoration: none;
+    color: white;
+}
+
+.hero {
+    min-height: 90vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    padding: 20px;
+}
+
+.hero-content {
+    max-width: 700px;
+}
+
+.hero h1 {
+    font-size: 3rem;
+    margin-bottom: 20px;
+}
+
+.hero p {
+    font-size: 1.2rem;
+    color: #c9d1d9;
+    margin-bottom: 25px;
+}
+
+.search-box {
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+}
+
+.search-box input {
+    padding: 12px;
+    width: 250px;
+    border-radius: 6px;
+    border: none;
+}
+
+.search-box button {
+    padding: 12px 20px;
+    border: none;
+    border-radius: 6px;
+    background: #238636;
+    color: white;
+    cursor: pointer;
+}
+
+.search-box button:hover {
+    background: #2ea043;
+}
+
+#result {
+    margin-top: 30px;
+}
+
+.user-card img {
+    width: 120px;
+    border-radius: 50%;
+    margin-bottom: 10px;
+}
